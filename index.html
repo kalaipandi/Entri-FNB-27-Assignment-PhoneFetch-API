@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>API Fetch</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h1>Phonebook</h1>
+
+<!-- Add Contact Section -->
+<input type="text" id="name" placeholder="Enter Name" required>
+<input type="tel" id="phone" placeholder="Enter Phone Number" required>
+<input type="email" id="email" placeholder="Enter Email" required>
+
+<!-- <button onclick="addContact()">Add Contact</button> -->
+
+<br><br>
+
+<!-- Search Contact -->
+<input type="text" id="search" placeholder="Search contact by name or phone" onkeyup="searchContact()">
+
+<h2>Contacts List</h2>
+
+
+<ul id="contactList">
+
+</ul>
+<button onclick="addContact()">Add Contact</button>
+<!-- <button onclick="deleteContact(index)">Delete</button>
+<button onclick="editContact(index)">Edit</button> -->
+<button onclick="clearContacts()">Clear All</button>
+<button onclick="fetchContact()">Load Sample Contacts</button>
+<script src="index.js"></script>
+</body>
+</html>

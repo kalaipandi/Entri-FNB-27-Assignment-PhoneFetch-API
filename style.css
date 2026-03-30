@@ -1,0 +1,65 @@
+/* Basic Page */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+}
+
+/* Header */
+h1 {
+    background-color: #4CAF50;
+    color: white;
+    padding: 15px;
+    margin: 0;
+}
+
+/* Inputs */
+input {
+    width: 250px;
+    padding: 10px;
+    margin: 8px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+/* Buttons */
+button {
+    padding: 10px 15px;
+    margin: 5px;
+    border: none;
+    border-radius: 5px;
+    background-color: #4CAF50;
+    color: white;
+    cursor: pointer;
+}
+
+/* Button hover */
+button:hover {
+    background-color: #45a049;
+}
+
+/* Contact List */
+ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+/* Each Contact Card */
+li {
+    background: white;
+    margin: 10px auto;
+    padding: 10px;
+    width: 460px;
+    border-radius: 5px;
+    box-shadow: 0 0 5px rgba(0,0,0,0.2);
+    text-align: left;
+}
+
+/* Search Box */
+#search {
+    width: 300px;
+    padding: 10px;
+    margin-top: 15px;
+}
